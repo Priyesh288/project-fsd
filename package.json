@@ -1,0 +1,44 @@
+{
+  "name": "project-fsd",
+  "version": "1.0.0",
+  "description": "Hospital Patient Management Backend API",
+  "main": "server.js",
+  "type": "commonjs",
+
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Priyesh288/project-fsd.git"
+  },
+
+  "keywords": [
+    "node",
+    "express",
+    "mongodb",
+    "hospital-api"
+  ],
+
+  "author": "",
+  "license": "ISC",
+
+  "bugs": {
+    "url": "https://github.com/Priyesh288/project-fsd/issues"
+  },
+
+  "homepage": "https://github.com/Priyesh288/project-fsd#readme",
+
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.0"
+  },
+
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
